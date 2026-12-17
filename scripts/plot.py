@@ -185,7 +185,7 @@ def plot(
         layout="constrained",
         squeeze=False,
         sharex=True,
-        sharey=True,
+        sharey=False,
     )
 
     # Iterate the axes and model data, plotting each
