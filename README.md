@@ -238,7 +238,7 @@ Example performance data from selected HPC systems is included in the [`benchmar
 
 ![Plot showing benchmark performance across 6 different GPU models](./benchmark-results/benchmark-flamegpu.svg)
 
-<!-- python3 scripts/plot.py -o benchmark-results/ --subplots --format svg -- benchmark-results/*.json -->
+<!-- python3 scripts/plot.py -o benchmark-results/ --subplots --format svg -- benchmark-results/v0.2/*.json -->
 
 ## License
 
