@@ -11,9 +11,14 @@ This repository includes multiple agent based models benchmarked at a range of s
   - The [*circles* scalable benchmark model][chisholm2017standardised], a point-based 3D model with local spatial communication using single-precision (FP32).
 - `circles_spatial3D_fp64`
   - The [*circles* scalable benchmark model][chisholm2017standardised], a point-based 3D model with local spatial communication using double-precision (FP64).
-- Additional benchmark models covering a broader range of typical ABM shapes will be added in the future.
+- `flocking_spatial3D_fp32`
+  - [Reynolds' Boids flocking model][reynolds1987flock], a point-based 3D model with local spatial communication using single-precision (FP32).
+- `flocking_spatial3D_fp64`
+  - [Reynolds' Boids flocking model][reynolds1987flock], a point-based 3D model with local spatial communication using double-precision (FP64).
+- `schelling_array2D_i32`
+  - [Schelling's model of segregation][schelling1971dynamic], a 2D discrete-grid model, using submodels for conflict resolution.
 
-The number of agents updates per second (`num_agents` * `num_steps` / `time`) is used as the Figure of Merit (FoM).
+The number of agents updates per second (`num_agents` * `num_steps` / `time`) is used as the Figure of Merit (FoM). Steps within submodels are not included in this metric.
 
 ## Status
 
@@ -257,3 +262,5 @@ This work used the HPC Hardware Lab which is part of the COSMA facility which in
 <!--  -->
 
 [chisholm2017standardised]: https://doi.org/10.1007/978-3-319-58943-5_25 "Chisholm, R., Richmond, P., Maddock, S. (2017). A Standardised Benchmark for Assessing the Performance of Fixed Radius Near Neighbours. In: Desprez, F., et al. Euro-Par 2016: Parallel Processing Workshops. Euro-Par 2016. Lecture Notes in Computer Science(), vol 10104. Springer, Cham. https://doi.org/10.1007/978-3-319-58943-5_25"
+[schelling1971dynamic]: https://doi.org/10.1080/0022250X.1971.9989794 "Schelling, T. C. (1971). Dynamic models of segregation. The Journal of Mathematical Sociology, 1(2), 143–186. https://doi.org/10.1080/0022250X.1971.9989794"
+[reynolds1987flock]: https://doi.org/10.1145/37401.37406 "Reynolds, C. W. (1987, August). Flocks, herds and schools: A distributed behavioral model. In Proceedings of the 14th annual conference on Computer graphics and interactive techniques (pp. 25-34)."
