@@ -172,7 +172,9 @@ cd build
 
 
 > [!CAUTION]
-> - Todo: Example of how to test correctness
+> Result validation is not yet implemented (todo).
+>
+> Successful execution of the [FLAMEGPU2 test suite](https://github.com/flameGPU/FLAMEGPU2#running-the-test-suites) has been relied upon in the interim
 
 #### Extracting Performance data
 
